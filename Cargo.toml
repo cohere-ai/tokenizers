@@ -4,7 +4,7 @@ version = "0.9.0"
 edition = "2021"
 
 [lib]
-crate-type = ["staticlib"]
+crate-type = ["rlib", "staticlib"]
 
 [dependencies]
 libc = "0.2.140"
